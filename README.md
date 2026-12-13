@@ -8,7 +8,7 @@ At its core, MoneyWise is a transaction ledger with a live dashboard on top. Eve
 
 ## Key features
 
-**Transaction logging with real validation.** The add-entry form rejects blank required fields, zero or negative amounts, and impossible calendar dates (for example, 30 February is caught and refused rather than silently rolled into March). Dates are entered as `dd/mm/yyyy` with a calendar picker, and the category list adapts to whether you're logging money in or money out.
+**Transaction logging with real validation.** The add-entry form rejects blank required fields, zero or negative amounts, and impossible calendar dates (for example, 30 February is caught and refused rather than silently rolled into March). Dates are entered with a calendar picker, and the category list adapts to whether you're logging money in or money out.
 
 **Persistent history, newest first.** All records are saved to the browser's `localStorage` and survive a page refresh or a full browser restart. The history list is always ordered newest-first, with a stable secondary sort so same-day entries keep a predictable order. Because storage is local, nothing ever leaves your device.
 
@@ -48,6 +48,16 @@ npm run preview    # serve the production build locally
 ```
 
 Open the local URL the dev server prints and you're tracking immediately — no sign-up required to start, and your data stays with you.
+
+## Deployment
+
+Deployment is done via vercel
+
+## Tools required to build this
+
+For frontend development, claude code is used.
+For Debugging, Antigravity IDE is used.
+API Keys from nvidia nim are used.
 
 ## Privacy
 
