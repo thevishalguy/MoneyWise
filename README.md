@@ -51,12 +51,14 @@ Open the local URL the dev server prints and you're tracking immediately — no 
 
 ## Deployment
 
-Deployment is done via vercel
+Deployment is done via Vercel.
 
 ## Tools required to build this
 
 For frontend development, claude code is used.
+
 For Debugging, Antigravity IDE is used.
+
 API Keys from nvidia nim are used.
 
 ## Privacy
