@@ -53,6 +53,9 @@ Open the local URL the dev server prints and you're tracking immediately — no 
 
 Deployment is done via Vercel.
 
+The Deployed app link ---> https://moneywise-tracker-seven.vercel.app/ 
+(works until Jan 1st 2027)
+
 ## Tools required to build this
 
 For frontend development, claude code is used.
